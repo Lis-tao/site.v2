@@ -1,0 +1,158 @@
+body {
+    background: #000;
+    color: #fff;
+    font-family: Arial;
+    margin: 0;
+    padding: 15px;
+}
+
+
+.header {
+    background: #111;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    border-bottom: 2px solid #fff;
+}
+
+.auth-buttons {
+    margin-top: 10px;
+}
+
+.auth-buttons a {
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 5px 12px;
+    text-decoration: none;
+    margin: 0 3px;
+    border-radius: 20px;
+}
+
+.auth-buttons a:hover {
+    background: #fff;
+    color: #000;
+}
+
+
+.menu {
+    background: #111;
+    padding: 10px;
+    margin-top: 15px;
+    width: 180px;
+    float: left;
+    border-radius: 10px;
+    border-left: 3px solid #fff;
+}
+
+.menu a {
+    color: #ccc;
+    display: block;
+    padding: 5px 0;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+
+.content {
+    background: #111;
+    padding: 15px;
+    margin-top: 15px;
+    margin-left: 200px;
+    border-radius: 10px;
+}
+
+
+.sidebar {
+    background: #111;
+    padding: 10px;
+    margin-top: 15px;
+    width: 150px;
+    float: right;
+    border-radius: 10px;
+    border-right: 3px solid #fff;
+}
+
+.sidebar a {
+    color: #ccc;
+    display: block;
+    padding: 5px 0;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
+
+.footer {
+    background: #111;
+    text-align: center;
+    padding: 10px;
+    margin-top: 15px;
+    clear: both;
+    border-radius: 10px;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+
+.auth-form {
+    background: #111;
+    padding: 30px;
+    text-align: center;
+    width: 350px;
+    margin: 50px auto;
+    border-radius: 15px;
+    border: 1px solid #fff;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 8px;
+    margin: 10px 0;
+    background: #000;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: #fff;
+}
+
+.auth-form button {
+    padding: 8px 25px;
+    background: #fff;
+    color: #000;
+    border: none;
+    margin-top: 10px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.auth-form button:hover {
+    background: #ccc;
+    cursor: pointer;
+}
+
+
+.content h1 {
+    color: #fff;
+    text-align: center;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 10px;
+}
+
+.content h2 {
+    color: #fff;
+    margin-top: 20px;
+}
